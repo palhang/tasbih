@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary">#1B5E20</color>
+    <color name="primary_dark">#0D3D14</color>
+    <color name="primary_light">#4C8C4A</color>
+    <color name="accent">#D4AF37</color>
+    <color name="bg_top">#E8F5E9</color>
+    <color name="bg_bottom">#FFFFFF</color>
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_muted">#6B6B6B</color>
+    <color name="white">#FFFFFF</color>
+</resources>

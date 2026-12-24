@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_ziarat"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_dark"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- کارت لعن -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/laan_title"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_dark"
+                android:gravity="center"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/laan_text"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:lineSpacingExtra="4dp"
+                android:gravity="right"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/countLaan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:gravity="center"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btnLaan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="+ شمارش لعن"
+                android:textColor="@color/white"
+                android:background="@drawable/btn_primary"
+                android:padding="12dp" />
+        </LinearLayout>
+
+        <!-- کارت سلام -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/salam_title"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_dark"
+                android:gravity="center"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/salam_text"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:lineSpacingExtra="4dp"
+                android:gravity="right"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/countSalam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:gravity="center"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btnSalam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="+ شمارش سلام"
+                android:textColor="@color/white"
+                android:background="@drawable/btn_primary"
+                android:padding="12dp" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnResetZiarat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_reset"
+            android:textColor="@color/primary_dark"
+            android:background="@drawable/btn_secondary"
+            android:backgroundTint="@null"
+            android:padding="14dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_gradient"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- بسم الله در بالا -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/bismillah"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_dark"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="40dp" />
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="3dp"
+        android:background="@color/accent"
+        android:layout_marginBottom="40dp" />
+
+    <!-- دکمه ۱: صلوات -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSalawat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_salawat"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@drawable/btn_primary"
+        android:padding="18dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- دکمه ۲: تسبیحات حضرت زهرا (س) -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnTasbih"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_tasbih"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@drawable/btn_primary"
+        android:padding="18dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- دکمه ۳: لعن و سلام زیارت عاشورا -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnZiarat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_ziarat"
+        android:textSize="18sp"
+        android:textColor="@color/primary_dark"
+        android:background="@drawable/btn_secondary"
+        android:backgroundTint="@null"
+        android:padding="18dp" />
+
+    <!-- فضای خالی -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- التماس دعا -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/footer"
+        android:textSize="14sp"
+        android:textColor="@color/text_muted"
+        android:gravity="center"
+        android:layout_marginBottom="12dp" />
+</LinearLayout>

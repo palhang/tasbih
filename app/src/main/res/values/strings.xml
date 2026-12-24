@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">tasbih</string>
+    <string name="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیمِ</string>
+    <string name="footer">التماس دعا - م. پ.</string>
+
+    <string name="btn_salawat">صلوات</string>
+    <string name="btn_tasbih">تسبیحات حضرت زهرا (س)</string>
+    <string name="btn_ziarat">لعن و سلام زیارت عاشورا</string>
+    <string name="btn_reset">صفر کردن</string>
+
+    <string name="allahu_akbar">الله اکبر</string>
+    <string name="alhamdulillah">الحمدلله</string>
+    <string name="subhanallah">سبحان الله</string>
+
+    <string name="laan_title">لعن</string>
+    <string name="salam_title">سلام</string>
+
+    <string name="salawat_text">اَللّهُمَّ صَلِّ عَلى مُحَمَّدٍ وَ آلِ مُحَمَّدٍ</string>
+    <string name="laan_text">اَللّهُمَّ الْعَنْ اَوَّلَ ظالِمٍ ظَلَمَ حَقَّ مُحَمَّدٍ وَ آلِ مُحَمَّدٍ، وَ آخِرَ تابِعٍ لَهُ عَلى ذلِکَ. اَللّهُمَّ الْعَنِ الْعِصابَةَ الَّتى جاهَدَتِ الْحُسَیْنَ، وَ شایَعَتْ وَ بایَعَتْ وَ تابَعَتْ عَلى قَتْلِه. اَللّهُمَّ الْعَنْهُمْ جَمیعًا</string>
+
+    <string name="salam_text">اَلسَّلامُ عَلَیْکَ یا اَبا عَبْدِ اللّهِ، وَ عَلَى الْاَرْواحِ الَّتى حَلَّتْ بِفِنائِکَ، عَلَیْکَ مِنّى سَلامُ اللّهِ اَبَدًا ما بَقیتُ وَ بَقِىَ اللَّیْلُ وَ النَّهارُ، وَ لا جَعَلَهُ اللّهُ آخِرَ الْعَهْدِ مِنّى لِزِیارَتِکُمْ.\n\nاَلسَّلامُ عَلَى الْحُسَیْنِ وَ عَلى عَلىِّ بْنِ الْحُسَیْنِ وَ عَلى اَوْلادِ الْحُسَیْنِ وَ عَلى اَصْحابِ الْحُسَیْنِ</string>
+</resources>
